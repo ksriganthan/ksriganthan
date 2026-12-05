@@ -105,6 +105,23 @@ https://github.com/ksriganthan/packops-backend
 
 ---
 
+### ⚽ sportClub – League Management with an AI Assistant
+**Scope:** Personal project built on FHNW coursework, developed with AI assistance<br>**Focus:** Full-stack development, security, LLM tool calling
+
+Management application for a football league (all 20 La Liga teams of the 2014/15 season, 239 players with skill ratings), grown from a Spring Boot teaching example into a complete application.
+
+- Spring Boot 3 backend (Java 25) with JPA, PostgreSQL 17 and schema versioning via Flyway
+- React 19 / TypeScript frontend with dashboard, player and team views and admin user management
+- Spring Security with roles (admin, user), session login, CSRF protection, login lockout and a Content Security Policy
+- Player transfers that move the fee between team budgets, with validation and clear HTTP error codes
+- AI assistant on Claude Haiku with a manual tool-use loop over read-only tools; every step is streamed live to the UI via Server-Sent Events
+- Tested end-to-end over real HTTP against PostgreSQL (Testcontainers), plus frontend tests; GitHub Actions CI builds and publishes a Docker image
+
+🔗 Repository:
+https://github.com/ksriganthan/sportClub
+
+---
+
 ### 🛒 Agile Application Lifecycle Management – Microservices
 **Scope:** Architecture-focused coursework<br>**Focus:** Microservices, REST, resilience
 
@@ -272,6 +289,23 @@ https://github.com/ksriganthan/packops
 
 🔗 Backend:
 https://github.com/ksriganthan/packops-backend
+
+---
+
+### ⚽ sportClub – Ligaverwaltung mit KI-Assistent
+**Umfang:** Eigenprojekt auf Basis einer FHNW-Übung, entwickelt mit AI-Unterstützung<br>**Schwerpunkt:** Full-Stack-Entwicklung, Security, LLM-Tool-Calling
+
+Verwaltung einer Fussballliga (alle 20 La-Liga-Teams der Saison 2014/15, 239 Spieler mit Skill-Ratings), aus einem Spring-Boot-Lehrbeispiel zu einer vollständigen Anwendung ausgebaut.
+
+- Spring-Boot-3-Backend (Java 25) mit JPA, PostgreSQL 17 und Schemaversionierung über Flyway
+- React-19-/TypeScript-Frontend mit Dashboard, Spieler- und Teamansicht sowie Benutzerverwaltung für Admins
+- Spring Security mit Rollen (Admin, User), Session-Login, CSRF-Schutz, Login-Sperre und Content Security Policy
+- Spielertransfers, die die Ablösesumme zwischen den Team-Budgets umbuchen, mit Validierung und klaren HTTP-Fehlercodes
+- KI-Assistent auf Claude Haiku mit eigener Tool-Use-Schleife über lesende Tools; jeder Schritt wird per Server-Sent Events live in der Oberfläche gezeigt
+- End-to-End über echtes HTTP gegen PostgreSQL getestet (Testcontainers), dazu Frontend-Tests; GitHub-Actions-CI baut und veröffentlicht ein Docker-Image
+
+🔗 Repository:
+https://github.com/ksriganthan/sportClub
 
 ---
 
