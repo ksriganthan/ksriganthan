@@ -105,7 +105,7 @@ https://github.com/ksriganthan/packops-backend
 ---
 
 ### ⚽ sportClub – League Management with an AI Assistant
-**Scope:** Personal project built on FHNW coursework, developed with AI assistance<br>**Focus:** Full-stack development, security, LLM tool calling
+**Scope:** Personal project, developed with AI assistance<br>**Focus:** Full-stack development, security, LLM tool calling
 
 Management application for a football league (all 20 La Liga teams of the 2014/15 season, 239 players with skill ratings), grown from a Spring Boot teaching example into a complete application.
 
@@ -275,7 +275,7 @@ https://github.com/ksriganthan/packops-backend
 ---
 
 ### ⚽ sportClub – Ligaverwaltung mit KI-Assistent
-**Umfang:** Eigenprojekt auf Basis einer FHNW-Übung, entwickelt mit AI-Unterstützung<br>**Schwerpunkt:** Full-Stack-Entwicklung, Security, LLM-Tool-Calling
+**Umfang:** Eigenprojekt, entwickelt mit AI-Unterstützung<br>**Schwerpunkt:** Full-Stack-Entwicklung, Security, LLM-Tool-Calling
 
 Verwaltung einer Fussballliga (alle 20 La-Liga-Teams der Saison 2014/15, 239 Spieler mit Skill-Ratings), aus einem Spring-Boot-Lehrbeispiel zu einer vollständigen Anwendung ausgebaut.
 
