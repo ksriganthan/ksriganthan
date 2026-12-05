@@ -139,22 +139,6 @@ https://github.com/ksriganthan/Agile_Application_Lifecycle_Management
 
 ---
 
-### 🎮 Battleship Client (Android)
-**Scope:** Client application<br>**Focus:** Mobile development & client–server interaction
-
-Android client for a multiplayer **Battleship game**, focusing on modern mobile development practices.
-
-Key aspects:
-- Kotlin and Jetpack Compose
-- MVVM architecture
-- REST-based communication with a game server
-- UI state and interaction management
-
-🔗 Repository:  
-https://github.com/ksriganthan/Battleship_Client
-
----
-
 ### 🤖 Machine Learning with Python
 **Scope:** Data science & machine learning coursework<br>**Focus:** Python fundamentals and classical machine learning
 
@@ -323,22 +307,6 @@ Schwerpunkte:
 
 🔗 Repository:  
 https://github.com/ksriganthan/Agile_Application_Lifecycle_Management
-
----
-
-### 🎮 Battleship Client (Android)
-**Umfang:** Client-Applikation<br>**Schwerpunkt:** Mobile Entwicklung und Client–Server-Interaktion
-
-Android-Client für ein Multiplayer-**Battleship-Spiel** mit Fokus auf moderne Praktiken der Mobile-Entwicklung.
-
-Schwerpunkte:
-- Kotlin und Jetpack Compose
-- MVVM-Architektur
-- REST-basierte Kommunikation mit einem Spielserver
-- Verwaltung von UI-Zustand und Interaktion
-
-🔗 Repository:  
-https://github.com/ksriganthan/Battleship_Client
 
 ---
 
