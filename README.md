@@ -26,7 +26,6 @@ Question-answering system over public Swiss collective labour agreements (GAV) t
 - **Three paths to an answer, measured against each other:** single-pass, a LangGraph workflow with a critic role, and an agent loop. On the same model and the same evaluation set the workflow wins on every metric, completing 20 of 20 cases against 17 and using about 40 percent less context per case
 - The critic's false positives traced to their cause through a two-factor ablation rather than guessed at through prompt attempts
 - Web interface served from the same application, with the three paths selectable
-- Next: Docker and GitHub Actions CI with an evaluation gate
 
 🔗 Repository:  
 https://github.com/ksriganthan/hr-policy-assistant
@@ -198,7 +197,6 @@ Frage-Antwort-System über öffentliche Schweizer Gesamtarbeitsverträge (GAV), 
 - **Drei Wege zur Antwort, gegeneinander gemessen:** einstufig, LangGraph-Workflow mit Kritik-Rolle und Agent-Loop. Auf demselben Modell und demselben Eval-Set gewinnt der Workflow in jeder Kennzahl, 20 von 20 Fällen durchgelaufen gegen 17 und rund 40 Prozent weniger Kontext je Fall
 - Die Fehlalarme der Kritik-Rolle über eine Ablation mit zwei Faktoren auf ihre Ursache zurückgeführt statt über Prompt-Versuche geraten
 - Bedienoberfläche aus derselben Anwendung ausgeliefert, die drei Wege darin wählbar
-- Als Nächstes: Docker und GitHub-Actions-CI mit Eval-Gate
 
 🔗 Repository:  
 https://github.com/ksriganthan/hr-policy-assistant
